@@ -3,7 +3,7 @@ from pathlib import Path
 import os
 
 # ponytail: one static sentence; no generator needed
-LINE = "A stranger you will never meet again held the elevator for you yesterday, and because you actually said thank you, they have been walking a little lighter all week."
+LINE = "The barista wrote your name wrong on purpose this morning, and now strangers everywhere are jealous of the secret friendship you have never actually had until today."
 
 def main() -> None:
     target = os.environ.get("ENTRY_OUT", "/output/entry.txt")
